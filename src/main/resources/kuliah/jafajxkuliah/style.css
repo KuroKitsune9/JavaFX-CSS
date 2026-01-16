@@ -1,0 +1,60 @@
+/* =========================
+   ROOT
+   ========================= */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f5f7fa;
+}
+
+/* =========================
+   LABEL
+   ========================= */
+.label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #333333;
+}
+
+/* =========================
+   INPUT
+   ========================= */
+.text-field,
+.password-field,
+.combo-box {
+    -fx-pref-width: 220px;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #cfd8dc;
+}
+
+.text-field:focused,
+.password-field:focused,
+.combo-box:focused {
+    -fx-border-color: #1976d2;
+}
+
+/* =========================
+   RADIO & CHECKBOX
+   ========================= */
+.radio-button,
+.check-box {
+    -fx-text-fill: #444;
+}
+
+/* =========================
+   BUTTON
+   ========================= */
+.button {
+    -fx-background-color: #1976d2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 16 8 16;
+}
+
+.button:hover {
+    -fx-background-color: #1565c0;
+}
+
+.button:pressed {
+    -fx-background-color: #0d47a1;
+}
